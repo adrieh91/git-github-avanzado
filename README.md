@@ -1,0 +1,9 @@
+# Git GitHub Avanzado
+
+[![Validar scripts shell](https://github.com/adrieh91/git-github-avanzado/actions/workflows/validate.yml/badge.svg)](https://github.com/adrieh91/git-github-avanzado/actions/workflows/validate.yml)
+
+Este repositorio contiene prácticas avanzadas de Git y GitHub.
+
+## Tarea 4
+
+En esta tarea se configura GitHub Actions para validar automáticamente scripts de shell usando ShellCheck.
