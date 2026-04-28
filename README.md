@@ -7,3 +7,7 @@ Este repositorio contiene prácticas avanzadas de Git y GitHub.
 ## Tarea 4
 
 En esta tarea se configura GitHub Actions para validar automáticamente scripts de shell usando ShellCheck.
+
+## Tarea 5
+
+En esta tarea se practica la limpieza del historial de commits usando git rebase interactivo.
