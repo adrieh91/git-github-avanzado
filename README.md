@@ -15,3 +15,8 @@ En esta tarea se practica la limpieza del historial de commits usando git rebase
 ## Versión actual
 
 Versión estable inicial: v1.0
+
+## Historial de versiones
+
+- v1.0: primera versión estable.
+- v1.1: mejora del script hola.sh y actualización del changelog.
