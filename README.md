@@ -11,3 +11,7 @@ En esta tarea se configura GitHub Actions para validar automáticamente scripts 
 ## Tarea 5
 
 En esta tarea se practica la limpieza del historial de commits usando git rebase interactivo.
+
+## Versión actual
+
+Versión estable inicial: v1.0
